@@ -1,0 +1,55 @@
+{
+  "status": "ok",
+  "errors": [],
+  "warnings": [],
+  "version": 1,
+  "drawing": "BK-101",
+  "scenario": "normal",
+  "generated_utc": "2026-12-12T08:38:23+00:00",
+  "input_sha256": {
+    "base": "31272fc69a5ed2422b902ee22aafaf1d062db4b0d158da7c287cbdea00f83e1e",
+    "spec": "a28e11228b12248ac06af56035657dc99bd67166679c8ff9d6ed1f93cb32b047"
+  },
+  "output_sha256": {
+    "plan.dwg": "de058b72944664da908267d5fbf36b6f7677c7abd24d4c69d60fcb18a2129938",
+    "plan.pdf": "1fb11668d49a294a231cf95d333b6f10e4ed50f2d9bcd7252ba410364a8ecd76"
+  },
+  "base_entities": 537,
+  "modelspace": {
+    "HATCH": 40,
+    "LINE": 262,
+    "CIRCLE": 27,
+    "TEXT": 171,
+    "LWPOLYLINE": 285,
+    "DIMENSION": 15,
+    "INSERT": 89,
+    "SOLID": 79
+  },
+  "scale": 160,
+  "zones": 34,
+  "routes": 15,
+  "branches": 0,
+  "walls": 104,
+  "new_fixtures": 83,
+  "existing_fixtures": 0,
+  "legend_entities": 118,
+  "pdf": {
+    "pages": 1,
+    "paper": "A1",
+    "paths": 1603,
+    "source": "DWG readback"
+  },
+  "engine": {
+    "dwg": "ACadSharp 3.8.86 (697f6e6 + section and handle fixes)",
+    "dxf": "1.4.3",
+    "pymupdf": "1.26.5",
+    "font": "STHeiti Medium.ttc"
+  },
+  "audit": {
+    "model_readback": true,
+    "ezdxf_errors": 0,
+    "ezdxf_fixes": 0,
+    "autocad_executed": false,
+    "host_package": false
+  }
+}

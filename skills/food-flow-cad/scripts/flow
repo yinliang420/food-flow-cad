@@ -1,0 +1,12 @@
+#!/bin/sh
+set -eu
+scripts=$(CDPATH= cd -- "$(dirname -- "$0")" && pwd -P)
+if [ -x "$scripts/../.dotnet/dotnet" ]; then
+    DOTNET_ROOT=$(CDPATH= cd -- "$scripts/../.dotnet" && pwd -P)
+    export DOTNET_ROOT
+    export PATH="$DOTNET_ROOT:$PATH"
+fi
+if [ -x "$scripts/../.venv/bin/python" ]; then
+    exec "$scripts/../.venv/bin/python" "$scripts/flow.py" "$@"
+fi
+exec python3 "$scripts/flow.py" "$@"

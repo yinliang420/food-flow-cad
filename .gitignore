@@ -1,0 +1,17 @@
+.DS_Store
+.omx/
+__pycache__/
+*.py[cod]
+.venv/
+bin/
+obj/
+*.dxf
+*.dwg
+*.pdf
+!examples/bakery/base.dwg
+!examples/bakery/*/plan.dwg
+!examples/bakery/*/plan.pdf
+.dotnet/
+.ruff_cache/
+.pytest_cache/
+.codec/
