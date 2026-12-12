@@ -29,7 +29,8 @@ def sha(path):
 
 
 def convert(src, dest):
-    exe = shutil.which("dotnet")
+    local = PROJECT.parents[1] / ".dotnet" / ("dotnet.exe" if os.name == "nt" else "dotnet")
+    exe = str(local) if local.is_file() else shutil.which("dotnet")
     if not exe:
         raise RuntimeError("找不到 dotnet，请使用 .NET 10 SDK 或指定其 PATH。")
     env = dict(os.environ, DOTNET_CLI_TELEMETRY_OPTOUT="1", DOTNET_NOLOGO="1")

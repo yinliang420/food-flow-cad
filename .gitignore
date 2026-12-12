@@ -15,3 +15,6 @@ obj/
 .ruff_cache/
 .pytest_cache/
 .codec/
+!examples/from-text/base.dwg
+!examples/from-text/result/*/plan.dwg
+!examples/from-text/result/*/plan.pdf

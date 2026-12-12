@@ -1,4 +1,4 @@
 interface:
   display_name: "食品工厂 CAD 动线图"
-  short_description: "按厂房底图与工艺需求绘制分区、物料和人员动线，交付 DWG 与 PDF"
-  default_prompt: "使用 $food-flow-cad 根据我的 DWG 底图和工艺需求生成分区动线图及核验过的 PDF。"
+  short_description: "从合同、对话和底图提取工艺要求，规划分区与动线并交付 DWG 和 PDF"
+  default_prompt: "使用 $food-flow-cad 根据合同、对话和厂房 DWG 规划各班次动线，列出待确认项并出图。"

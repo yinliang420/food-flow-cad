@@ -88,7 +88,16 @@ def inspect_drawing(base):
         elif kind in ("TEXT", "MTEXT"):
             labels.append({**info, "text": e.plain_text(), "at": xy(e.dxf.insert)})
         elif kind == "INSERT":
-            fixtures.append({**info, "name": e.dxf.name, "at": xy(e.dxf.insert)})
+            fixtures.append(
+                {
+                    **info,
+                    "name": e.dxf.name,
+                    "at": xy(e.dxf.insert),
+                    "rotation": e.dxf.rotation,
+                    "xscale": e.dxf.xscale,
+                    "yscale": e.dxf.yscale,
+                }
+            )
         elif kind == "LINE":
             lines.append({**info, "points": [xy(e.dxf.start), xy(e.dxf.end)]})
     return {
@@ -247,7 +256,25 @@ def main():
     gen.add_argument("--out", type=Path, required=True)
     gen.add_argument("--scenario")
     gen.add_argument("--host", action="store_true", help="附带 AutoCAD 原生执行文件")
+    plan = subs.add_parser("plan", help="从合同与对话识别需求、规划路线，按需出图")
+    plan.add_argument("--contract", type=Path, action="append", default=[], help="合同或技术附件，可重复")
+    plan.add_argument("--chat", type=Path, action="append", default=[], help="按时间顺序追加的对话，可重复")
+    plan.add_argument("--previous", type=Path, help="上一轮 requirements.json")
+    plan.add_argument("--interpret", type=Path, help="按原文编号补充的语义解释")
+    plan.add_argument("--base", type=Path, help="房间、墙与开口已标注的 DWG")
+    plan.add_argument("--floor", type=Path, help="可选，经确认的几何清单；忽略其中全部旧路线")
+    plan.add_argument("--out", type=Path, required=True)
+    plan.add_argument("--draw", action="store_true", help="完成规划并通过检查后出 DWG 和 PDF")
+    plan.add_argument("--host", action="store_true", help="附带 AutoCAD 执行包")
     args = cli.parse_args()
+    if args.command == "plan":
+        from planning import run_plan
+
+        result = run_plan(args, inspect_drawing, generate, unique)
+        print(encode(result), end="")
+        if args.draw and not result["drawn"]:
+            sys.exit(2)
+        return
     if args.command == "inspect":
         report = encode(inspect_drawing(args.base))
         if args.out:

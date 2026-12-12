@@ -1,0 +1,554 @@
+{
+  "version": 1,
+  "records": [
+    {
+      "id": "src_4186750ef14b8ad3",
+      "kind": "contract",
+      "file": "contract.txt",
+      "sha256": "043325a2a3b7273348b9fd721e6727e42431daf3e69b86f7a01e1bd16fc47afc",
+      "location": "第1行",
+      "text": "熟食与冷食中央厨房工艺设计合同摘录（演示）"
+    },
+    {
+      "id": "src_0cf0d4680b8a745b",
+      "kind": "contract",
+      "file": "contract.txt",
+      "sha256": "043325a2a3b7273348b9fd721e6727e42431daf3e69b86f7a01e1bd16fc47afc",
+      "location": "第3行",
+      "text": "1. 蔬菜从原料接收间经原料冷藏库、粗洗间送到切配间。"
+    },
+    {
+      "id": "src_3512fdd098c83dd5",
+      "kind": "contract",
+      "file": "contract.txt",
+      "sha256": "043325a2a3b7273348b9fd721e6727e42431daf3e69b86f7a01e1bd16fc47afc",
+      "location": "第4行",
+      "text": "2. 熟食从切配间进入熟食加工间，经冷却间送入内包装间。"
+    },
+    {
+      "id": "src_79be53311372a9dd",
+      "kind": "contract",
+      "file": "contract.txt",
+      "sha256": "043325a2a3b7273348b9fd721e6727e42431daf3e69b86f7a01e1bd16fc47afc",
+      "location": "第5行",
+      "text": "3. 成品由内包装间经外包装间送至成品冷库。"
+    },
+    {
+      "id": "src_e1c3caf8b761950f",
+      "kind": "contract",
+      "file": "contract.txt",
+      "sha256": "043325a2a3b7273348b9fd721e6727e42431daf3e69b86f7a01e1bd16fc47afc",
+      "location": "第6行",
+      "text": "4. 人员从人员更衣入口经人员与物流走廊进入切配间。"
+    },
+    {
+      "id": "src_dcacc36fc3dc05cc",
+      "kind": "contract",
+      "file": "contract.txt",
+      "sha256": "043325a2a3b7273348b9fd721e6727e42431daf3e69b86f7a01e1bd16fc47afc",
+      "location": "第7行",
+      "text": "5. 器具回收路线：器具清洗间→清洁器具间。"
+    },
+    {
+      "id": "src_f96356c6379f3f8c",
+      "kind": "contract",
+      "file": "contract.txt",
+      "sha256": "043325a2a3b7273348b9fd721e6727e42431daf3e69b86f7a01e1bd16fc47afc",
+      "location": "第8行",
+      "text": "6. 废弃物从熟食加工间经废弃物暂存间送到废弃物外运间。"
+    },
+    {
+      "id": "src_d2c4511ef9290725",
+      "kind": "contract",
+      "file": "contract.txt",
+      "sha256": "043325a2a3b7273348b9fd721e6727e42431daf3e69b86f7a01e1bd16fc47afc",
+      "location": "第9行",
+      "text": "7. 分区说明：内包装间、冷却间和清洁器具间属于清洁作业区，原料接收间和外包装间属于一般作业区。"
+    },
+    {
+      "id": "src_ed995613b21e5f65",
+      "kind": "chat",
+      "file": "chat.txt",
+      "sha256": "a52e1f8bcb902b134238b6b0ff3f4ebb955771a587cfeb0b0c64f78c98c07421",
+      "location": "第1行",
+      "text": "客户补充对话（演示）"
+    },
+    {
+      "id": "src_04d944d6625fe10f",
+      "kind": "chat",
+      "file": "chat.txt",
+      "sha256": "a52e1f8bcb902b134238b6b0ff3f4ebb955771a587cfeb0b0c64f78c98c07421",
+      "location": "第3行",
+      "text": "客户：成品路线改为内包装间→外包装间→成品冷库→发货暂存。"
+    },
+    {
+      "id": "src_9e33507f2165b2bd",
+      "kind": "chat",
+      "file": "chat.txt",
+      "sha256": "a52e1f8bcb902b134238b6b0ff3f4ebb955771a587cfeb0b0c64f78c98c07421",
+      "location": "第4行",
+      "text": "客户：保留蔬菜路线。"
+    },
+    {
+      "id": "src_5668925694e7b1fc",
+      "kind": "chat",
+      "file": "chat.txt",
+      "sha256": "a52e1f8bcb902b134238b6b0ff3f4ebb955771a587cfeb0b0c64f78c98c07421",
+      "location": "第5行",
+      "text": "客户：新增一条包材线，从包材仓经包材消毒间送到内包装间。"
+    },
+    {
+      "id": "src_3ec097d8b6cc8a7a",
+      "kind": "chat",
+      "file": "chat.txt",
+      "sha256": "a52e1f8bcb902b134238b6b0ff3f4ebb955771a587cfeb0b0c64f78c98c07421",
+      "location": "第6行",
+      "text": "客户：人员不得经过原料接收间。"
+    },
+    {
+      "id": "src_d7bc45f93dc30010",
+      "kind": "chat",
+      "file": "chat.txt",
+      "sha256": "a52e1f8bcb902b134238b6b0ff3f4ebb955771a587cfeb0b0c64f78c98c07421",
+      "location": "第7行",
+      "text": "客户：清场班只保留器具回收、废弃物和人员路线。"
+    },
+    {
+      "id": "src_73276fe0d9092b86",
+      "kind": "chat",
+      "file": "chat.txt",
+      "sha256": "a52e1f8bcb902b134238b6b0ff3f4ebb955771a587cfeb0b0c64f78c98c07421",
+      "location": "第8行",
+      "text": "客户：清场班将熟食加工间、冷却间和内包装间调整为清场待复核区。"
+    }
+  ],
+  "overrides": {},
+  "route_ids": {
+    "蔬菜": "R01",
+    "熟食": "R02",
+    "成品": "R03",
+    "人员": "R04",
+    "器具回收": "R05",
+    "废弃物": "R06",
+    "包材": "R07"
+  },
+  "events": [
+    {
+      "ref": "src_4186750ef14b8ad3.1",
+      "origin": "contract",
+      "action": "note",
+      "reason": "文档标题或表头"
+    },
+    {
+      "ref": "src_0cf0d4680b8a745b.1",
+      "origin": "contract",
+      "action": "set",
+      "name": "蔬菜",
+      "kind": "material",
+      "steps": [
+        "原料接收间",
+        "原料冷藏库",
+        "粗洗间",
+        "切配间"
+      ]
+    },
+    {
+      "ref": "src_3512fdd098c83dd5.1",
+      "origin": "contract",
+      "action": "set",
+      "name": "熟食",
+      "kind": "material",
+      "steps": [
+        "切配间",
+        "熟食加工间",
+        "冷却间",
+        "内包装间"
+      ]
+    },
+    {
+      "ref": "src_79be53311372a9dd.1",
+      "origin": "contract",
+      "action": "set",
+      "name": "成品",
+      "kind": "product",
+      "steps": [
+        "内包装间",
+        "外包装间",
+        "成品冷库"
+      ]
+    },
+    {
+      "ref": "src_e1c3caf8b761950f.1",
+      "origin": "contract",
+      "action": "set",
+      "name": "人员",
+      "kind": "people",
+      "steps": [
+        "人员更衣入口",
+        "人员与物流走廊",
+        "切配间"
+      ]
+    },
+    {
+      "ref": "src_dcacc36fc3dc05cc.1",
+      "origin": "contract",
+      "action": "set",
+      "name": "器具回收",
+      "kind": "return",
+      "steps": [
+        "器具清洗间",
+        "清洁器具间"
+      ]
+    },
+    {
+      "ref": "src_f96356c6379f3f8c.1",
+      "origin": "contract",
+      "action": "set",
+      "name": "废弃物",
+      "kind": "waste",
+      "steps": [
+        "熟食加工间",
+        "废弃物暂存间",
+        "废弃物外运间"
+      ]
+    },
+    {
+      "ref": "src_d2c4511ef9290725.1",
+      "origin": "contract",
+      "action": "check_zone",
+      "rules": [
+        {
+          "zones": [
+            "内包装间",
+            "冷却间",
+            "清洁器具间"
+          ],
+          "class": "清洁作业区"
+        },
+        {
+          "zones": [
+            "原料接收间",
+            "外包装间"
+          ],
+          "class": "一般作业区"
+        }
+      ]
+    },
+    {
+      "ref": "src_ed995613b21e5f65.1",
+      "origin": "chat",
+      "action": "note",
+      "reason": "文档标题或表头"
+    },
+    {
+      "ref": "src_04d944d6625fe10f.1",
+      "origin": "chat",
+      "action": "change",
+      "name": "成品",
+      "kind": "product",
+      "steps": [
+        "内包装间",
+        "外包装间",
+        "成品冷库",
+        "发货暂存"
+      ],
+      "before": [
+        "内包装间",
+        "外包装间",
+        "成品冷库"
+      ]
+    },
+    {
+      "ref": "src_9e33507f2165b2bd.1",
+      "origin": "chat",
+      "action": "keep",
+      "name": "蔬菜"
+    },
+    {
+      "ref": "src_5668925694e7b1fc.1",
+      "origin": "chat",
+      "action": "set",
+      "name": "包材",
+      "kind": "packaging",
+      "steps": [
+        "包材仓",
+        "包材消毒间",
+        "内包装间"
+      ]
+    },
+    {
+      "ref": "src_3ec097d8b6cc8a7a.1",
+      "origin": "chat",
+      "action": "forbid",
+      "name": "人员",
+      "steps": [
+        "原料接收间"
+      ]
+    },
+    {
+      "ref": "src_d7bc45f93dc30010.1",
+      "origin": "chat",
+      "action": "scene",
+      "scene": "清场班",
+      "routes": [
+        "器具回收",
+        "废弃物",
+        "人员"
+      ]
+    },
+    {
+      "ref": "src_73276fe0d9092b86.1",
+      "origin": "chat",
+      "action": "zone",
+      "scene": "清场班",
+      "zones": [
+        "熟食加工间",
+        "冷却间",
+        "内包装间"
+      ],
+      "class": "清场待复核区"
+    }
+  ],
+  "routes": [
+    {
+      "id": "R01",
+      "name": "蔬菜",
+      "kind": "material",
+      "steps": [
+        "原料接收间",
+        "原料冷藏库",
+        "粗洗间",
+        "切配间"
+      ],
+      "refs": [
+        "src_0cf0d4680b8a745b.1",
+        "src_9e33507f2165b2bd.1"
+      ],
+      "forbidden": [],
+      "visited": [
+        "原料接收间",
+        "原料冷藏库",
+        "粗洗间",
+        "切配间"
+      ],
+      "via": [
+        "F_11F",
+        "F_129",
+        "F_133"
+      ],
+      "length_m": 38.3
+    },
+    {
+      "id": "R02",
+      "name": "熟食",
+      "kind": "material",
+      "steps": [
+        "切配间",
+        "熟食加工间",
+        "冷却间",
+        "内包装间"
+      ],
+      "refs": [
+        "src_3512fdd098c83dd5.1"
+      ],
+      "forbidden": [],
+      "visited": [
+        "切配间",
+        "熟食加工间",
+        "冷却间",
+        "内包装间"
+      ],
+      "via": [
+        "F_EA",
+        "F_131",
+        "F_DD"
+      ],
+      "length_m": 30.0
+    },
+    {
+      "id": "R03",
+      "name": "成品",
+      "kind": "product",
+      "steps": [
+        "内包装间",
+        "外包装间",
+        "成品冷库",
+        "发货暂存"
+      ],
+      "refs": [
+        "src_79be53311372a9dd.1",
+        "src_04d944d6625fe10f.1"
+      ],
+      "forbidden": [],
+      "visited": [
+        "内包装间",
+        "外包装间",
+        "成品冷库",
+        "发货暂存"
+      ],
+      "via": [
+        "F_12F",
+        "F_139",
+        "F_143"
+      ],
+      "length_m": 36.0
+    },
+    {
+      "id": "R04",
+      "name": "人员",
+      "kind": "people",
+      "steps": [
+        "人员更衣入口",
+        "人员与物流走廊",
+        "切配间"
+      ],
+      "refs": [
+        "src_e1c3caf8b761950f.1",
+        "src_3ec097d8b6cc8a7a.1"
+      ],
+      "forbidden": [
+        "原料接收间"
+      ],
+      "visited": [
+        "人员更衣入口",
+        "人员与物流走廊",
+        "切配间"
+      ],
+      "via": [
+        "F_FF",
+        "F_F6"
+      ],
+      "length_m": 37.1
+    },
+    {
+      "id": "R05",
+      "name": "器具回收",
+      "kind": "return",
+      "steps": [
+        "器具清洗间",
+        "清洁器具间"
+      ],
+      "refs": [
+        "src_dcacc36fc3dc05cc.1"
+      ],
+      "forbidden": [],
+      "visited": [
+        "器具清洗间",
+        "清洁器具间"
+      ],
+      "via": [
+        "F_11D"
+      ],
+      "length_m": 12.0
+    },
+    {
+      "id": "R06",
+      "name": "废弃物",
+      "kind": "waste",
+      "steps": [
+        "熟食加工间",
+        "废弃物暂存间",
+        "废弃物外运间"
+      ],
+      "refs": [
+        "src_f96356c6379f3f8c.1"
+      ],
+      "forbidden": [],
+      "visited": [
+        "熟食加工间",
+        "废弃物暂存间",
+        "废弃物外运间"
+      ],
+      "via": [
+        "F_13B",
+        "F_145"
+      ],
+      "length_m": 26.9
+    },
+    {
+      "id": "R07",
+      "name": "包材",
+      "kind": "packaging",
+      "steps": [
+        "包材仓",
+        "包材消毒间",
+        "内包装间"
+      ],
+      "refs": [
+        "src_5668925694e7b1fc.1"
+      ],
+      "forbidden": [],
+      "visited": [
+        "包材仓",
+        "包材消毒间",
+        "内包装间"
+      ],
+      "via": [
+        "F_11B",
+        "F_125"
+      ],
+      "length_m": 24.0
+    }
+  ],
+  "suggestions": [],
+  "questions": [],
+  "warnings": [
+    "成品 已按 src_04d944d6625fe10f.1 更改，需核对原约定与变更授权",
+    "沿用底图门窗符号，已有设施的通行权限需人工核对。"
+  ],
+  "changes": {
+    "added": [
+      "包材"
+    ],
+    "changed": [
+      "成品",
+      "人员"
+    ],
+    "retained": [
+      "蔬菜",
+      "熟食",
+      "器具回收",
+      "废弃物"
+    ],
+    "removed": []
+  },
+  "suggestion_changes": {},
+  "revision": 2,
+  "sheets": [
+    {
+      "id": "normal",
+      "name": "生产班",
+      "verified_routes": [
+        "R01",
+        "R02",
+        "R03",
+        "R04",
+        "R05",
+        "R06",
+        "R07"
+      ],
+      "sha256": {
+        "plan.dwg": "a221171fb44892caae3df14b4a826c79cf947afe906d3f16b4a41594ef4a55a8",
+        "plan.pdf": "f88b96920146028eb4d74285ed4def79db967840a38fcae1c54ec16ba655210d"
+      }
+    },
+    {
+      "id": "wash",
+      "name": "清场班",
+      "verified_routes": [
+        "R04",
+        "R05",
+        "R06"
+      ],
+      "sha256": {
+        "plan.dwg": "97d2383da0412016054cb7998f312ebc5d0404cf01aaee5aa85924b061627a21",
+        "plan.pdf": "67c71ef43cf67f61c8438a3eb6d6c5cdc5aaeb789fa0a6f00320caad57407a0b"
+      }
+    }
+  ],
+  "drawn": true,
+  "previous_sha256": "3589f24983e5b0180a02b6ed4127ebfad12150cbd5ea39e3747810848cf8fda5",
+  "base_sha256": "841b88b60f9137ac7d8c23f61d8fa8db79f3f4b5427a43632286fc94f88c5029",
+  "floor_sha256": null,
+  "status": "已出图，供复核"
+}

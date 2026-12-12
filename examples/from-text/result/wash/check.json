@@ -1,0 +1,56 @@
+{
+  "status": "review",
+  "errors": [],
+  "warnings": [
+    "沿用底图门窗符号，已有设施的通行权限需人工核对。"
+  ],
+  "version": 1,
+  "drawing": "FF-101",
+  "scenario": "wash",
+  "generated_utc": "2026-12-12T09:02:34+00:00",
+  "input_sha256": {
+    "base": "841b88b60f9137ac7d8c23f61d8fa8db79f3f4b5427a43632286fc94f88c5029",
+    "spec": "27538f584f5644c5106780b0fe16421bebafaa57c26a5f405927691e5cfdaa23"
+  },
+  "output_sha256": {
+    "plan.dwg": "97d2383da0412016054cb7998f312ebc5d0404cf01aaee5aa85924b061627a21",
+    "plan.pdf": "67c71ef43cf67f61c8438a3eb6d6c5cdc5aaeb789fa0a6f00320caad57407a0b"
+  },
+  "base_entities": 157,
+  "modelspace": {
+    "HATCH": 27,
+    "LWPOLYLINE": 66,
+    "TEXT": 60,
+    "LINE": 63,
+    "INSERT": 41,
+    "DIMENSION": 12,
+    "SOLID": 17
+  },
+  "scale": 137,
+  "zones": 20,
+  "routes": 3,
+  "branches": 0,
+  "walls": 50,
+  "new_fixtures": 0,
+  "existing_fixtures": 37,
+  "legend_entities": 57,
+  "pdf": {
+    "pages": 1,
+    "paper": "A1",
+    "paths": 459,
+    "source": "DWG readback"
+  },
+  "engine": {
+    "dwg": "ACadSharp 3.8.86 (697f6e6 + section and handle fixes)",
+    "dxf": "1.4.3",
+    "pymupdf": "1.26.5",
+    "font": "STHeiti Medium.ttc"
+  },
+  "audit": {
+    "model_readback": true,
+    "ezdxf_errors": 0,
+    "ezdxf_fixes": 0,
+    "autocad_executed": false,
+    "host_package": false
+  }
+}
